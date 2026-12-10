@@ -11,4 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Ragul711/synchub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
