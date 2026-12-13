@@ -16,9 +16,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Hash Table
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Greedy
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Sorting
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 <!---LeetCode Topics End-->
