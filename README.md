@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Ragul711/synchub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Search
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Ragul711/synchub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Sorting
 |  |
