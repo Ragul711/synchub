@@ -19,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Ragul711/synchub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Hash Table
 |  |
@@ -43,4 +45,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ragul711/synchub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+## Two Pointers
+|  |
+| ------- |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 <!---LeetCode Topics End-->
