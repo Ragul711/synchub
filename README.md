@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Ragul711/synchub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ragul711/synchub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Ragul711/synchub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ragul711/synchub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Array
@@ -49,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+## Brainteaser
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
+## Probability and Statistics
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
 <!---LeetCode Topics End-->
