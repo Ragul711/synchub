@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Ragul711/synchub/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ragul711/synchub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Greedy
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Brainteaser
 |  |
@@ -59,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1227-airplane-seat-assignment-probability](https://github.com/Ragul711/synchub/tree/master/1227-airplane-seat-assignment-probability) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
