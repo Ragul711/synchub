@@ -66,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Ragul711/synchub/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
