@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ragul711/synchub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Ragul711/synchub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ragul711/synchub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0202-happy-number](https://github.com/Ragul711/synchub/tree/master/0202-happy-number) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ragul711/synchub/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
