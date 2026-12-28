@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ragul711/synchub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ragul711/synchub/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Ragul711/synchub/tree/master/0162-find-peak-element) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/Ragul711/synchub/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Ragul711/synchub/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Ragul711/synchub/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ragul711/synchub/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -77,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ragul711/synchub/tree/master/0557-reverse-words-in-a-string-iii) |
+## Simulation
+|  |
+| ------- |
+| [1535-find-the-winner-of-an-array-game](https://github.com/Ragul711/synchub/tree/master/1535-find-the-winner-of-an-array-game) |
 <!---LeetCode Topics End-->
